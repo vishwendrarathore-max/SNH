@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spice and Harbour | A Luxury Culinary Journey</title>
+    <meta name="description" content="Discover the finest spices and maritime excellence at Spice and Harbour. A curated experience of taste and tradition.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="overflow: hidden;">
+
+    <!-- Intro Animation Overlay -->
+    <div id="intro-overlay">
+        <!-- Video Placeholder: Replace 'YOUR_VIDEO_URL.mp4' with the actual video file you provide -->
+        <video id="intro-video" autoplay muted playsinline loop>
+            <source src="vid/mp___Your_browser_does_not_support_the_video_tag_.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="overlay-content">
+            <h1>Global Shipping Port</h1>
+            <button id="enter-btn" onclick="enterSite()">Enter Website</button>
+        </div>
+    </div>
+
+    <!-- Main Website Content -->
+    <div id="main-content">
+        <header>
+            <a href="#" class="logo">SPICE & HARBOUR</a>
+            <nav>
+                <ul>
+                    <li><a href="#about">Our Story</a></li>
+                    <li><a href="#collection">Collection</a></li>
+                    <li><a href="#experience">The Experience</a></li>
+                    <li><a href="#contact">Visit Us</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section class="hero">
+                <div class="hero-content">
+                    <p>Where the Silk Road meets the Sea</p>
+                    <h1>Ancient Flavours,<br>Modern Elegance</h1>
+                    <a href="#collection" class="cta-button">Explore the Collection</a>
+                </div>
+            </section>
+
+            <section id="about">
+                <h2 class="section-title">The Essence of Spice & Harbour</h2>
+                <div class="grid">
+                    <div class="card">
+                        <h3>Heritage</h3>
+                        <p>Our journey began in the vibrant docks of the old world, where rare spices were traded for gold. We carry that legacy forward, sourcing only the most exceptional botanical treasures.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Curation</h3>
+                        <p>Each spice in our collection is hand-selected by master blenders who understand the delicate balance between heat, aroma, and soul.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Vessel</h3>
+                        <p>Just as a ship protects its precious cargo, our bespoke packaging ensures the volatile oils and vibrant colours of our spices remain pristine until they reach your kitchen.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="collection" class="bg-alternate">
+                <h2 class="section-title">The Signature Selection</h2>
+                <div class="grid">
+                    <div class="card collection-card">
+                        <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&q=80&w=400" alt="Saffron">
+                        <h3>Saffron Gold</h3>
+                        <p>The world's most precious spice, sourced from the sun-drenched fields of Khorasan.</p>
+                    </div>
+                    <div class="card collection-card">
+                        <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&q=80&w=400" alt="Cardamom">
+                        <h3>Emerald Cardamom</h3>
+                        <p>Hand-picked pods with an intense, citrusy aroma that speaks of misty tropical highlands.</p>
+                    </div>
+                    <div class="card collection-card">
+                        <img src="https://images.unsplash.com/photo-1591123720164-de1348028a82?auto=format&fit=crop&q=80&w=400" alt="Peppercorns">
+                        <h3>Tellicherry Black</h3>
+                        <p>Bold, sun-dried peppercorns with a complex heat that lingers like a harbor sunset.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="experience">
+                <h2 class="section-title">The Experience</h2>
+                <div class="grid">
+                    <div class="card experience-card">
+                        <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&q=80&w=600" alt="Culinary Experience Tasting Room">
+                        <div>
+                            <h3>A Sensory Journey</h3>
+                            <p>Immerse yourself in our exclusive tasting rooms where the history, aroma, and flavor profiles of the world's most exquisite spices are revealed. Let our master blenders guide you through a curated exploration of taste.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact" class="bg-alternate">
+                <h2 class="section-title">Visit Us</h2>
+                <div class="grid">
+                    <div class="card">
+                        <h3>Our Flagship Boutique</h3>
+                        <p>Neemuch<br>Madhya Pradesh<br>India</p>
+                        <div style="margin-top: 1.5rem;">
+                            <strong>Hours:</strong><br>
+                            Tuesday - Saturday: 10:00 AM - 7:00 PM<br>
+                            Sunday: 11:00 AM - 5:00 PM
+                        </div>
+                    </div>
+                    <div class="card contact-card-wide">
+                        <h3>Reserve a Tasting</h3>
+                        <form class="contact-form">
+                            <div class="form-group">
+                                <label for="name" class="visually-hidden">Your Name</label>
+                                <input type="text" id="name" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email" class="visually-hidden">Your Email</label>
+                                <input type="email" id="email" placeholder="Your Email" required>
+                            </div>
+                            <button type="submit" class="cta-button" style="align-self: flex-start;">Send Request</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Spice & Harbour. Crafted for the connoisseur.</p>
+        </footer>
+    </div>
+
+    <script src="intro.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
